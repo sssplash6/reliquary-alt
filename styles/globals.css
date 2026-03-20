@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #1a1814;
+  --ink2: #6b6760;
+  --ink3: #a8a49e;
+  --surface: #faf9f7;
+  --surface2: #f2f0ec;
+  --surface3: #e8e4de;
+  --accent: #3d3580;
+  --accent-light: #eeedfe;
+  --accent-text: #2e2760;
+  --border: rgba(26,24,20,0.1);
+  --border2: rgba(26,24,20,0.18);
+}
+
+* { box-sizing: border-box; }
+
+html { font-family: 'Lora', Georgia, serif; background: var(--surface); color: var(--ink); }
+
+body { min-height: 100vh; }
+
+input, textarea, select, button { font-family: inherit; }
+
+::placeholder { color: var(--ink3); }
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--accent) !important;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--surface3); border-radius: 3px; }
